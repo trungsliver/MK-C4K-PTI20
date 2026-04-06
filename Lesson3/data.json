@@ -1,0 +1,102 @@
+[
+    {
+        "username": "ductrung",
+        "email": "ductrung@gmail.com",
+        "password": "12345678"
+    },
+    {
+        "username": "nguyenvana",
+        "email": "nguyenvana@gmail.com",
+        "password": "VanA@123"
+    },
+    {
+        "username": "tranthib",
+        "email": "tranthib@yahoo.com",
+        "password": "TranB@456"
+    },
+    {
+        "username": "leminhc",
+        "email": "leminhc@gmail.com",
+        "password": "MinhC@789"
+    },
+    {
+        "username": "phamthid",
+        "email": "phamthid@gmail.com",
+        "password": "PhamD@321"
+    },
+    {
+        "username": "hoanganhe",
+        "email": "hoanganhe@gmail.com",
+        "password": "AnhE@654"
+    },
+    {
+        "username": "vuthif",
+        "email": "vuthif@gmail.com",
+        "password": "VuF@987"
+    },
+    {
+        "username": "dangquangh",
+        "email": "dangquangh@gmail.com",
+        "password": "QuangH@159"
+    },
+    {
+        "username": "buitrang",
+        "email": "buitrang@gmail.com",
+        "password": "Trang@753"
+    },
+    {
+        "username": "phamduyk",
+        "email": "phamduyk@gmail.com",
+        "password": "DuyK@852"
+    },
+    {
+        "username": "ngoclinh",
+        "email": "ngoclinh@gmail.com",
+        "password": "Linh@951"
+    },
+    {
+        "username": "thanhson",
+        "email": "thanhson@gmail.com",
+        "password": "Son@147"
+    },
+    {
+        "username": "minhquan",
+        "email": "minhquan@gmail.com",
+        "password": "Quan@258"
+    },
+    {
+        "username": "hoanglong",
+        "email": "hoanglong@gmail.com",
+        "password": "Long@369"
+    },
+    {
+        "username": "tuananh",
+        "email": "tuananh@gmail.com",
+        "password": "Tuan@111"
+    },
+    {
+        "username": "kimngan",
+        "email": "kimngan@gmail.com",
+        "password": "Ngan@222"
+    },
+    {
+        "username": "quynhchi",
+        "email": "quynhchi@gmail.com",
+        "password": "Chi@333"
+    },
+    {
+        "username": "anhthu",
+        "email": "anhthu@gmail.com",
+        "password": "Thu@444"
+    },
+    {
+        "username": "baongoc",
+        "email": "baongoc@gmail.com",
+        "password": "Ngoc@555"
+    },
+    {
+        "username": "trungkien",
+        "email": "trungkien@gmail.com",
+        "password": "Kien@666"
+    }
+]
